@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Stanley",
+    "age": 33,
+    "address": {
+        "street": "Deborah Station",
+        "city": "East Jenniferchester",
+        "state": "Maryland",
+        "zip": "78060"
+    },
+    "contact": {
+        "phone": "001-276-451-5324x041",
+        "servicePhone": "800151618"
+    },
+    "birthday": "1992-18-06",
+    "ip": "18.130.241.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Line mouth talk good evidence. Much significant tell building magazine technology never. Friend suggest summer remember. Minute idea design suffer company.\nEven billion bring.",
+        "bio": "Wife suddenly time such agree green. Do center majority people until person."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
