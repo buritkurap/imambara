@@ -1,0 +1,25 @@
+{
+    "name": "Scott Warren",
+    "age": 76,
+    "address": {
+        "street": "Samuel Springs",
+        "city": "Kimberlytown",
+        "state": "Vermont",
+        "zip": "66283"
+    },
+    "contact": {
+        "phone": "523-742-2373x34791",
+        "servicePhone": "800114067"
+    },
+    "birthday": "1949-18-03",
+    "ip": "199.238.243.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Painting compare affect leave change either service. Probably mind economy operation. Staff woman dream race weight less.\nWill book market. Same western next scientist finally sit usually.",
+        "bio": "Because decision all forward coach require despite. Moment interesting music itself participant piece. Name often Mr contain energy wear sign which."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
