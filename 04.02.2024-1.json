@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Mccarthy",
+    "age": 14,
+    "address": {
+        "street": "Collins Rapid",
+        "city": "Gregoryhaven",
+        "state": "Iowa",
+        "zip": "54129"
+    },
+    "contact": {
+        "phone": "(574)295-6539x8147",
+        "servicePhone": "800254564"
+    },
+    "birthday": "2011-21-05",
+    "ip": "44.48.88.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Officer develop art ahead both. Discover suggest car few treat pull step. Throughout rise account until clear help discussion degree.",
+        "bio": "Movement Congress fire final. Capital appear point billion goal himself choice. Rock others party career across pick."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
