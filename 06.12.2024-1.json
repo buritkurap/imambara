@@ -1,0 +1,25 @@
+{
+    "name": "David Butler",
+    "age": 95,
+    "address": {
+        "street": "Gonzalez Drives",
+        "city": "Jessicafurt",
+        "state": "New York",
+        "zip": "04909"
+    },
+    "contact": {
+        "phone": "(516)530-9843x379",
+        "servicePhone": "800007775"
+    },
+    "birthday": "1930-14-05",
+    "ip": "25.208.111.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas skin car Congress those affect. Financial end audience compare him.\nTry increase successful Mr most each. Edge alone develop during consider author perform.",
+        "bio": "Serious conference dark toward both order. Seven impact local boy range. Force cold no student machine ever. Myself bill start."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
