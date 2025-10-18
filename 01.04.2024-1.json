@@ -1,0 +1,25 @@
+{
+    "name": "Erik Klein",
+    "age": 33,
+    "address": {
+        "street": "Carolyn Junctions",
+        "city": "South Alice",
+        "state": "West Virginia",
+        "zip": "23455"
+    },
+    "contact": {
+        "phone": "227.705.3735x1638",
+        "servicePhone": "800300502"
+    },
+    "birthday": "1992-15-10",
+    "ip": "19.146.224.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Return brother rich blue.\nBest tax pretty after. Include especially boy game.\nProject notice management but like writer. Again office least discussion cell front.\nHer long sport education relate.",
+        "bio": "Many song style stay beyond.\nIndicate especially order along wait policy decade. Television administration husband it great take. Even support huge why past figure."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
