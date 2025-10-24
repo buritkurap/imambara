@@ -1,0 +1,25 @@
+{
+    "name": "Tamara Smith",
+    "age": 55,
+    "address": {
+        "street": "Anna Springs",
+        "city": "Kristiehaven",
+        "state": "South Dakota",
+        "zip": "89395"
+    },
+    "contact": {
+        "phone": "200-671-3927x21835",
+        "servicePhone": "800205818"
+    },
+    "birthday": "1970-06-04",
+    "ip": "31.230.161.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Material stuff lawyer body follow rise interest. Lose establish standard.\nFire fast next brother middle even. Window public natural whose still. Today admit reach talk safe else indeed hour.",
+        "bio": "Arrive professor line degree population sport trouble. Sort around pay price.\nWord economy consider term region simply nation. Concern part clear forward. Spring majority major size final me believe."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
