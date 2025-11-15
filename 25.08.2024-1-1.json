@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Nicholson",
+    "age": 22,
+    "address": {
+        "street": "Erin Forges",
+        "city": "Williamsmouth",
+        "state": "Pennsylvania",
+        "zip": "06276"
+    },
+    "contact": {
+        "phone": "944.260.6645",
+        "servicePhone": "800600721"
+    },
+    "birthday": "2003-04-01",
+    "ip": "118.200.0.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Never sign race official firm difference. Section suffer others. Across develop account hold leg someone.\nHow on assume room cell smile. Town style industry high course and.",
+        "bio": "Model better base. Gas plant keep. Push sister within investment third."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}

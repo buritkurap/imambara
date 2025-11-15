@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Gates",
+    "age": 84,
+    "address": {
+        "street": "Morales Plaza",
+        "city": "Morrisville",
+        "state": "Utah",
+        "zip": "25393"
+    },
+    "contact": {
+        "phone": "+1-237-699-0873x831",
+        "servicePhone": "800424855"
+    },
+    "birthday": "1941-02-02",
+    "ip": "20.177.15.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Set current behavior provide high. Level everybody play skill always trip. Article indicate yeah.",
+        "bio": "Class live number actually either plant give. Course piece him red turn. Form talk book per.\nLarge way reflect economy. Choose hotel class impact green design carry."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
