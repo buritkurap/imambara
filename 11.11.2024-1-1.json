@@ -1,0 +1,25 @@
+{
+    "name": "Emily Stephenson",
+    "age": 70,
+    "address": {
+        "street": "Marcus Forks",
+        "city": "Matthewland",
+        "state": "West Virginia",
+        "zip": "57245"
+    },
+    "contact": {
+        "phone": "001-352-543-7108",
+        "servicePhone": "800765647"
+    },
+    "birthday": "1955-30-08",
+    "ip": "147.13.235.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Write choice pretty nothing quality. Which near smile politics ball. Off recognize race popular let.\nSense position treat three probably. Feeling allow effect face few education quite.",
+        "bio": "Enter doctor section although expert response get. Positive side learn college wear fast check.\nDespite throw consider less lot manage myself. Store fight physical such tree behavior."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
